@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aprende Tablas - TDH</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧮 Aprende Tablas de Multiplicar</h1>
+
+    <!-- Registro de usuario -->
+    <div id="registro" class="seccion">
+      <p>¿Cómo te llamas?</p>
+      <input type="text" id="nombre-usuario" placeholder="Tu nombre" maxlength="20" />
+      <button id="guardar-nombre">Continuar</button>
+    </div>
+
+    <!-- Configuración -->
+    <div id="config" class="oculto">
+      <label for="tabla">Elige una tabla:</label>
+      <select id="tabla">
+        <option value="random">Aleatoria</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button id="empezar">¡Empezar! (Examen)</button>
+      <button id="practicar">Modo Práctica</button>
+    </div>
+
+    <!-- Modo examen -->
+    <div id="juego" class="oculto">
+      <h2 id="pregunta"></h2>
+      <input type="number" id="respuesta" placeholder="Tu respuesta..." />
+      <button id="verificar">Verificar</button>
+      <p id="feedback"></p>
+      <button id="siguiente" class="oculto">Siguiente</button>
+    </div>
+
+    <!-- Modo práctica -->
+    <div id="practica" class="oculto">
+      <h2 id="pregunta-practica"></h2>
+      <input type="number" id="respuesta-practica" placeholder="Tu respuesta..." />
+      <button id="verificar-practica">Verificar</button>
+      <p id="feedback-practica"></p>
+      <button id="siguiente-practica">Siguiente</button>
+      <button id="volver-menu-practica">Volver al menú</button>
+    </div>
+
+    <!-- Progreso -->
+    <div id="progreso" class="oculto">
+      <p>Progreso: <span id="aciertos">0</span> / <span id="total">0</span></p>
+    </div>
+
+    <!-- Recompensa -->
+    <div id="recompensa" class="oculto">
+      🎉 ¡Excelente trabajo! 🎉
+    </div>
+
+    <!-- Tabla de mejores promedios -->
+    <div id="mejores-promedios">
+      <h2>🏆 Mejores Promedios</h2>
+      <table id="tabla-promedios">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nombre</th>
+            <th>Tabla</th>
+            <th>Promedio (%)</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-tabla-promedios">
+          <!-- Se llena con JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Canvas de confeti -->
+  <canvas id="confeti"></canvas>
+
+  <!-- Sonidos -->
+  <!-- Sonidos -->
+<audio id="sonido-correcto" src="sounds/correcto.mp3"></audio>
+<audio id="sonido-error" src="sounds/error.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

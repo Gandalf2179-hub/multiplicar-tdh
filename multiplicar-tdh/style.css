@@ -1,0 +1,176 @@
+/* Estilo base */
+body {
+  font-family: 'Comic Sans MS', sans-serif;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container {
+  background: #fffbe6;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin: 15px 0;
+}
+
+label, select {
+  font-size: 1.2em;
+  display: block;
+  margin: 10px 0;
+}
+
+select, input[type="text"], input[type="number"] {
+  padding: 8px;
+  font-size: 1.1em;
+  border-radius: 8px;
+  border: 2px solid #ff9f43;
+  width: 100%;
+  max-width: 200px;
+  margin: 10px auto;
+  text-align: center;
+}
+
+button {
+  background: #ff9f43;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 8px 0;
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 90%;
+  max-width: 250px;
+}
+
+button:hover {
+  background: #ff6b6b;
+}
+
+.oculto {
+  display: none !important;
+}
+
+.seccion {
+  display: block;
+}
+
+#feedback, #feedback-practica {
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+
+.correcto {
+  color: #2ecc71;
+  animation: bounce 0.5s;
+}
+
+.incorrecto {
+  color: #e74c3c;
+}
+
+@keyframes bounce {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+#recompensa {
+  font-size: 1.5em;
+  color: #00b894;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Tabla de promedios */
+#mejores-promedios {
+  margin-top: 25px;
+  font-size: 0.95em;
+}
+
+#tabla-promedios {
+  width: 100%;
+  max-width: 450px;
+  margin: 10px auto;
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+
+#tabla-promedios th,
+#tabla-promedios td {
+  border: 1px solid #ccc;
+  padding: 6px;
+}
+
+#tabla-promedios th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+/* Confeti */
+#confeti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  button {
+    font-size: 1em;
+    padding: 8px 15px;
+    width: 85%;
+  }
+
+  input[type="text"], input[type="number"], select {
+    font-size: 1em;
+    padding: 6px;
+    width: 80%;
+  }
+
+  #tabla-promedios {
+    font-size: 0.8em;
+  }
+}
